@@ -1,0 +1,27 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fff6e1;
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* main container helper */
+.main-container {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+/* small responsiveness nicety */
+@media (max-width: 600px) {
+  .main-container { padding: 12px; margin: 12px; }
+}
